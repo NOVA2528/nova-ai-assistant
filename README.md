@@ -1,4 +1,4 @@
-
+#NOVA-CUSTOM-PA
 **Nova** is a lightweight, privacy-first personal AI assistant built with Python, Gradio, and Ollama. Designed to run smoothly on modest consumer hardware (such as 2 GB VRAM GPUs and 8 GB system RAM), Nova pairs local LLM inference with a custom **Dynamic Emotion Engine**, deterministic **slash commands**, and persistent local memory.
 
 ---
